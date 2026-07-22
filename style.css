@@ -1,0 +1,290 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: white;
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* Navigation bar */
+
+header {
+    background-color: white;
+    border-bottom: 1px solid #dddddd;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    gap: 30px;
+    margin: 0 auto;
+    max-width: 1100px;
+    padding: 18px 25px;
+}
+
+.navbar a {
+    color: #15968b;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: #0d625c;
+    text-decoration: underline;
+}
+
+/* Banner */
+
+.banner {
+    height: 430px;
+    overflow: hidden;
+    position: relative;
+}
+
+.banner img {
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+
+.banner-message {
+    background-color: rgba(0, 0, 0, 0.7);
+    bottom: 0;
+    color: white;
+    font-size: 24px;
+    left: 0;
+    opacity: 0;
+    padding: 18px;
+    position: absolute;
+    text-align: center;
+    transform: translateY(100%);
+    transition: 0.3s ease;
+    width: 100%;
+}
+
+.banner:hover .banner-message {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Profile */
+
+.profile {
+    margin: 0 auto;
+    max-width: 850px;
+    padding: 70px 25px 40px;
+    text-align: center;
+}
+
+.profile-image {
+    border-radius: 50%;
+    height: 160px;
+    margin: 0 auto 20px;
+    object-fit: cover;
+    width: 160px;
+}
+
+.profile h1 {
+    color: #15968b;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.profile p {
+    color: #555555;
+    margin: 0 auto;
+    max-width: 650px;
+}
+
+.profile h2,
+.gallery-section h2,
+.contact h2 {
+    color: #15968b;
+    font-size: 27px;
+    margin-bottom: 30px;
+}
+
+.line {
+    background-color: #15968b;
+    height: 3px;
+    margin: 30px auto 18px;
+    width: 100px;
+}
+
+/* Portfolio */
+
+.portfolio {
+    margin: 0 auto;
+    max-width: 1000px;
+    padding: 20px 25px 60px;
+}
+
+.project {
+    align-items: center;
+    display: grid;
+    gap: 35px;
+    grid-template-columns: 300px 1fr;
+    margin-bottom: 45px;
+}
+
+.project img {
+    border-radius: 10px;
+    height: 200px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.project-text h3 {
+    color: #15968b;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.project-text p {
+    color: #555555;
+    margin-bottom: 12px;
+}
+
+.project-text a {
+    color: #15968b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.project-text a:hover {
+    text-decoration: underline;
+}
+
+/* Gallery */
+
+.gallery-section {
+    margin: 0 auto;
+    max-width: 1100px;
+    padding: 30px 25px 70px;
+    text-align: center;
+}
+
+.gallery {
+    display: grid;
+    gap: 14px;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.gallery img {
+    border-radius: 8px;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.25s ease;
+    width: 100%;
+}
+
+.gallery img:hover {
+    transform: scale(1.03);
+}
+
+/* Contact */
+
+.contact {
+    background-color: #f4f4f4;
+    padding: 60px 25px;
+    text-align: center;
+}
+
+.contact p {
+    margin: 0 auto 25px;
+    max-width: 600px;
+}
+
+.contact a {
+    background-color: #15968b;
+    border-radius: 5px;
+    color: white;
+    display: inline-block;
+    padding: 12px 25px;
+    text-decoration: none;
+}
+
+.contact a:hover {
+    background-color: #0d625c;
+}
+
+/* Footer */
+
+footer {
+    background-color: #222222;
+    color: white;
+    padding: 24px;
+    text-align: center;
+}
+
+/* Tablet */
+
+@media screen and (max-width: 800px) {
+    .banner {
+        height: 340px;
+    }
+
+    .project {
+        grid-template-columns: 230px 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile */
+
+@media screen and (max-width: 600px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .banner {
+        height: 250px;
+    }
+
+    .banner-message {
+        font-size: 19px;
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+    .profile h1 {
+        font-size: 26px;
+    }
+
+    .project {
+        display: block;
+    }
+
+    .project img {
+        height: 220px;
+        margin-bottom: 18px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 260px;
+    }
+}
